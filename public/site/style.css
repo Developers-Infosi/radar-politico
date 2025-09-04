@@ -1,0 +1,21 @@
+@font-face {
+  font-family: font-title-main;
+  src: url('/site/fonts/thell-woenk-trial/ThellwoenktrialRegular-L3elW.otf');
+}
+
+.font-logo{
+    font-family: font-title-main;
+    color: #fff;
+    font-size:45px;
+}
+
+.text-white{
+    color: #fff;
+}
+
+.link-privacypolices:hover{
+    color:#ce0000;
+}
+.link-useterms:hover {
+    color:#ce0000;
+}
